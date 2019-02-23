@@ -15,5 +15,6 @@ The aim of the project is to design and develop an original, versatile smart gre
 * Mobile User Monitoring
 * Historical Data and Tracking
 * Automated Watering and Light Systems
+![Alt text](https://github.com/Team12-UofG/SmartGreenhouse/blob/master/Features.png?raw=true) 
 
 ***
