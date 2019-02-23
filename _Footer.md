@@ -1,1 +1,1 @@
-![Alt text](https://github.com/Team12-UofG/SmartGreenhouse/blob/master/SocialMedia.jpeg?raw=true)
+![Alt text](https://github.com/Team12-UofG/SmartGreenhouse/blob/master/SocialMedia.jpg?raw=true)
