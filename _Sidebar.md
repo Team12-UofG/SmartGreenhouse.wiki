@@ -1,0 +1,3 @@
+## Project Aims
+
+The aim of the project is to design and develop an original, versatile smart greenhouse that is capable of detecting and responding in real time to a number of changes in environmental conditions. Our product will exploit the full capability of Raspberry Pi to create a more sophisticated product than those already in design stages or on the market, all for a more affordable budget. This will involve implementing an novel automated response system and a real-time display of current and historic environmental data.
