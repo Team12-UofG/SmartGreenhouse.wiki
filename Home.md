@@ -8,17 +8,3 @@ Due to increases in population, climate change and urbanisation the agricultural
 
 _Image from the CGIAR Research Program on Climate Change, Agriculture and Food Security._
 ***
-
-### Project Aims
-The aim of the project is to design and develop an original, versatile smart greenhouse that is capable of detecting and responding in real time to a number of changes in environmental conditions. Our product will exploit the full capability of Raspberry Pi to create a more sophisticated product than those already in design stages or on the market, all for a more affordable budget. This will involve implementing an novel automated response system and a real-time display of current and historic environmental data. 
-***
-
-### Features
-* Modular Sensor System
-* Real Time Readings
-* Mobile User Monitoring
-* Historical Data and Tracking
-* Automated Watering and Light Systems
-![Alt text](https://github.com/Team12-UofG/SmartGreenhouse/blob/media/Features.png?raw=true) 
-
-***
