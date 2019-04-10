@@ -1,3 +1,0 @@
-Motivation 
-Aims 
-Features
