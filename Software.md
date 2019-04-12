@@ -1,4 +1,4 @@
-### Software
+## Software
 * [User Stories, System Diagram & State Diagram][uml]
 * [Documentation][documentation]
 
