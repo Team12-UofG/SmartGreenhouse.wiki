@@ -2,7 +2,7 @@
 
 <p align="center">
   <br><br>
-  <img src="https://github.com/Team12-UofG/SmartGreenhouse/blob/media/UserStories.png?raw=true">
+  <img src="https://github.com/Team12-UofG/SmartGreenhouse/blob/media/User Stories.png?raw=true">
 </p>
 
 ### System Diagram
