@@ -1,4 +1,4 @@
-### Motivation
+## Motivation
 Due to increases in population, climate change and urbanisation the agricultural industry faces challenges in adapting to accommodating increasing demand. This, along with advancements in smart technology has given rise to the smart greenhouse, an automated support system for plant growth. Monitoring and control systems can be implemented to produce a self-controlled microclimate that in turn saves time, reduces labour demand, and help plants thrive in a sustainable well-maintained environment.
 <p align="center">
   <br><br>
@@ -8,5 +8,5 @@ Due to increases in population, climate change and urbanisation the agricultural
   <i>Image from the CGIAR Research Program on Climate Change, Agriculture and Food Security.</i>
 </p>  
 
-### Aim 
+## Aim 
 The aim of the project is to design and develop a modular smart greenhouse that is capable of detecting and responding to a number of changes in environmental conditions in real time. A number of sensors will be used to measure soil moisture, humidity, temperature, amount of sunlight, CO2 and even plant growth. The system will also incorporate automated light and temperature control in addition to an automated watering system, thus ensuring that plants can thrive without any human intervention. Moreover, the real-time measurements will be displayed on an online web portal enabling the user to view the real-time and historic growth of the plant.
