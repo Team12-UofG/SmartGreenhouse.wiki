@@ -4,6 +4,7 @@
     * [Aim][projectaim]
     * [Features & Functionality][featuresandfunctionality]
 * [Software][software]
+    * [Design][design]
     * [User Stories, System Diagram & State Diagram][uml]
     * [Documentation][documentation]
 * [Hardware][hardware]
@@ -21,6 +22,7 @@
 [projectaim]: https://github.com/Team12-UofG/SmartGreenhouse/wiki/Project-Aim
 [featuresandfunctionality]: https://github.com/Team12-UofG/SmartGreenhouse/wiki/Features-and-Functionality
 [software]: https://github.com/Team12-UofG/SmartGreenhouse/wiki/Software
+[design]: https://github.com/Team12-UofG/SmartGreenhouse/wiki/design
 [uml]: https://github.com/Team12-UofG/SmartGreenhouse/wiki/User-Stories,-System-Diagram-and-State-Diagram
 [documentation]: https://github.com/Team12-UofG/SmartGreenhouse/wiki/Documentation
 [hardware]: https://github.com/Team12-UofG/SmartGreenhouse/wiki/Hardware
