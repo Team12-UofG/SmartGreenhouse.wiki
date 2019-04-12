@@ -1,4 +1,4 @@
-# My menu
+# Navigate Wiki
 * [Home][home]
 * [Project Overview][projectoverview]
     * [Aim][projectaim]
