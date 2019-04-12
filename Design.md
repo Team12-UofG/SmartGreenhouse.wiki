@@ -1,4 +1,4 @@
-## Design
+## Software Design
 
 * **How much time is allocated to hard, software and debugging and how is this interleaved?**  
 Releases, issues on github, tests, branches
