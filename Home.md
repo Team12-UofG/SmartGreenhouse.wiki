@@ -5,7 +5,6 @@
 </p>
 
 # Table of Contents
-# My menu
 * [Home][home]
 * [Project Overview][projectoverview]
     * [Aim][projectaim]
@@ -22,7 +21,7 @@
     * [Real Time Assessment][realtime]
     * [Comparison to Existing Solutions][compare] 
     * [Publicity and Promotion][publicity]
-    * [Development Team][team]
+    * [Team of Developers][team]
 
 [home]: https://github.com/Team12-UofG/SmartGreenhouse/wiki/Home
 [projectoverview]: https://github.com/Team12-UofG/SmartGreenhouse/wiki/Project-Overview
@@ -40,6 +39,6 @@
 [realtime]: https://github.com/Team12-UofG/SmartGreenhouse/wiki/Real-Time-Assessment
 [compare]: https://github.com/Team12-UofG/SmartGreenhouse/wiki/Comparison-to-Existing-Solutions
 [publicity]: https://github.com/Team12-UofG/SmartGreenhouse/wiki/Publicity-and-Promotion
-[team]: https://github.com/Team12-UofG/SmartGreenhouse/wiki/Development-Team
+[team]: https://github.com/Team12-UofG/SmartGreenhouse/wiki/Team-of-Developers
 
 ***
