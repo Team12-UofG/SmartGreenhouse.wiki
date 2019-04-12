@@ -1,7 +1,7 @@
 # Welcome to the wiki page for SmartGreenhouse! 
 <p align="center">
   <br><br>
-  <img src="https://github.com/Team12-UofG/SmartGreenhouse/blob/media/Logo_light.png?raw=true">
+  <img src="https://github.com/Team12-UofG/SmartGreenhouse/blob/media/logo_white.png?raw=true">
 </p>
 
 # Table of Contents
