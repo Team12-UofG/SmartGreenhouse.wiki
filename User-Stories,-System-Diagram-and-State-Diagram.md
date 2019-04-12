@@ -1,10 +1,10 @@
-### User Stories
+## User Stories
 
 <p align="center">
   <br><br>
   <img src="https://github.com/Team12-UofG/SmartGreenhouse/blob/media/User Stories.png?raw=true">
 </p>
 
-### System Diagram
+## System Diagram
 
-### State Diagram 
+## State Diagram 
