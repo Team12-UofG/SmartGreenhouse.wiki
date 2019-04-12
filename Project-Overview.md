@@ -1,4 +1,4 @@
-# Project Overview 
+## Project Overview 
 
 * [Aim][projectaim]
 * [Features & Functionality][featuresandfunctionality]
