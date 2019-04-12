@@ -4,7 +4,7 @@
     * [Aim][projectaim]
     * [Features & Functionality][featuresandfunctionality]
 * [Software][software]
-    * [User Stories, System Diagram and State Diagram][uml]
+    * [User Stories, System Diagram & State Diagram][uml]
     * [Documentation][documentation]
 * [Hardware][hardware]
     * [Component List & Selection Reasoning][components]
