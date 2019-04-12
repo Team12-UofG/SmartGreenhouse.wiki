@@ -1,11 +1,11 @@
-# Circuit Design
+## Circuit Design
 
-## UVI/Light Sensor
+### UVI/Light Sensor
 
-## Environment Sensor
+### Environment Sensor
 
-## Soil Moisture Sensor
+### Soil Moisture Sensor
 
-## Response Control 
+### Response Control 
 
-## LED Matrices
+### LED Matrices
