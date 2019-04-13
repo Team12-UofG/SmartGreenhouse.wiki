@@ -14,4 +14,4 @@
 <br> 
 Status view from an Android phone
 <br>
- <img src="https://github.com/Team12-UofG/SmartGreenhouse/blob/media/PhoneViewStatus.png" width="55%">
+ <img src="https://github.com/Team12-UofG/SmartGreenhouse/blob/media/PhoneViewStatus.png" width="65%">
