@@ -10,4 +10,7 @@
 <p align="center">
   <br><br>
   <img src="https://github.com/Team12-UofG/SmartGreenhouse/blob/media/FEATURES.png?raw=true">  
-</p> 
+</p>
+<br> 
+Status view from an Android phone
+ <img src="https://github.com/Team12-UofG/SmartGreenhouse/blob/media/PhoneViewStatus.png" width="55%">
