@@ -14,8 +14,29 @@
 | Water piping 9mm x 12mm          |   Amazon |  £2.99      |  [here](https://www.amazon.co.uk/Metres-Flexible-Tubing-Aquarium-Plastic/dp/B0764MWS2Q/ref=sr_1_59?keywords=9mm+water+pump+pipe&qid=1553686883&s=diy&sr=1-59)      |
 | Raspberry Pi Header          |   Mouser | £1.14      | [here](https://www.mouser.co.uk/ProductDetail/Adafruit/2222?qs=sGAEpiMZZMsMyYRRhGMFNhmPBiclXg21QVJnSoTyCdM%3D)       |
 | STP36NF06L Nchannel MOSFET (x3)    |   Mouser |       £3.15   |   [here](https://www.mouser.co.uk/ProductDetail/STMicroelectronics/STP36NF06L?qs=VREXnN%2FAp%252Bs1GSYBEqE5Vw==) |
+| 5mm Blue LED (x16) | Farnell | £4.48 | [here](https://uk.farnell.com/optek-technology/ovlfr3c7/led-5mm-30deg-red/dp/1497975)|
+| 5mm Red LED  (x40) | Farnell | £3.36 | [here](https://uk.farnell.com/vishay/tlcr5800/led-5mm-red-35cd-616nm/dp/4912445)|
 
-Total cost: £67.43
+Total cost: £75
 
+Miscellaneous
+* 56 Ohm Resistor (x20) 
+* 100 Ohm Resistor (x16)
+* 1k Ohm Resistor (x4)
+* 2.2k Ohm Resistor (x2)
+* 4.7k Ohm Resistor (x2)
+* 10k Ohm Resistor (x6) 
+* 1M Ohm Resistor (x1)
+* 10uF Capacitor (x1)
+* 100nF Capacitor (x4)
+* 1N4148 Diode (x4)
+* BA15004 Diode (x1)
+* Molex connectors
+* Terminal blocks
+* Cables
 
 ## Selection Reasoning
+The three key requirements for a plant to grow are: light, water, and heat. As such, the SmartGreenhouse system was developed to monitor and meet the requirements to keep a plant happy and healthy.
+The UV light sensor and environment sensor were chosen as they are both digital sensors that can communicate with the Raspberry Pi over I2C. The Bosch BME680 is the only environment sensor in its price range with the ability to give a reading for the air quality. Additionally, the VEML6075 is the only UV light sensor available, all other digital light sensors do not measure UVA and UVB, which is required for plants to grow. A digital soil moisture sensor was not available and so a capacitive soil moisture sensor was developed as resistive soil moisture sensors are susceptible to corrosion and thus the performance degrades over time. The design of the capacitive soil moisture sensor is based on a novel sensor design proposed by N. R. Harris and A. Stonard([see](https://www.researchgate.net/publication/329373426_A_Printed_Capacitance_Sensor_for_Soil_Moisture_Measurement)).
+
+The soil moisture sensor uses a waterproof capacitive probe, which consists of interdigitated tracks printed on a PCB. The probe is in series with a 1M Ohm resistor connected to the input of a buffer Op-Amp to reduce the parasitic capacitance produced by the leads of the probe. The output of the Op-Amp is fed into an ADC which converts the voltage reading from the capacitive probe into a digital value that can be read by the Raspberry Pi over I2C.
