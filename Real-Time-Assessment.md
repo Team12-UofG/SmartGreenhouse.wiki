@@ -9,10 +9,10 @@
 | Call to Reading       | 3.285              | 547.7                   | 0.897968                   | 0.57     |
 | Call to Data Upload   |     N/A            |      N/A                |       N/A                  | 7.6        |
  
-|                       | LED Panels (ms)    | Heat Mat (ms)           | Motor (ms)                 | All (ms) |
+|                       | LED Panels (ms)    | Heat Mat (ms)           | Motor (ms)                 | All (us) |
 |:---------------------:|:------------------:|:-----------------------:| :------------------------: | :------: |
-| Initialisation        |                    |                         |                            |          |
-| Automatic Response    |                    |                         |                            |          |
+| Initialisation        |      N/A           |          N/A            |          N/A               |    17    |
+| Automatic Response    |        2.13us      |        2.13us           |           2.13us           |   N/A    |
 
 * **What is the sampling rate?**
 The sensors are read every 500ms. This sampling speed will appear instant to the user.
