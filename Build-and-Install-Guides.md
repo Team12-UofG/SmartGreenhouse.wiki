@@ -45,5 +45,7 @@
 
 ## Installation Instructions
 * Download the binaries from the SmartGreenhouse GitHub release page [here](https://github.com/Team12-UofG/SmartGreenhouse/releases).
-* Compile the code using the g++ compiler and the relevant linker flags
+* Compile the code using the g++ compiler and the relevant linker flags:
+
+
 `g++ -o demo demo.cpp bme680.c -lwiringPi -lmysqlclient -lrt`
