@@ -5,7 +5,7 @@
     * [Features & Functionality][featuresandfunctionality]
 * [Software][software]
     * [Design][design]
-    * [User Stories, System Diagram & State Diagram][uml]
+    * [User Stories & State Diagram][uml]
     * [Documentation][documentation]
 * [Hardware][hardware]
     * [Component List & Selection Reasoning][components]
