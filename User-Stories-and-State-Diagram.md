@@ -10,8 +10,6 @@
 
 _Please find full details of these user stories in file at SmartGreenhouse/media/SmartGreenhouse User Stories.pdf._
 
-## System Diagram
-
 ## State Diagram   
 <p align="center">
   <br><br>
