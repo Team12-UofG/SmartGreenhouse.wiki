@@ -1,7 +1,7 @@
 ## Component List 
 | Item          | Source         | Price         | Link  |
 | ------------- |-------------   |-------------   | ----- |
-| Planter       | Zoro | £4.79 | [here] (https://www.zoro.co.uk/shop/office-supplies-and-stationery/plastic-storage-boxes/allstore-5-8ltr-350x190x120mm-storage-box-with-lid/ps/ZT1053115X?utm_campaign=pla-Office+Supplies+%26+Stationery+-+&utm_source=google&utm_medium=shopping-pla&utm_keyword=ZT1053115X&istCompanyId=6aa6787b-063e-4414-802d-129f235df603&istItemId=wtqitaqqxr&istBid=tztx&gclid=CjwKCAiAqOriBRAfEiwAEb9oXVgaVr7igdg9EMyAitKHyWwhL_ADk_pCZo07LlG5CLdbwRtpNXiO1RoCmfgQAvD_BwE)
+| Planter       | Zoro | £4.79 | [here](https://www.zoro.co.uk/shop/office-supplies-and-stationery/plastic-storage-boxes/allstore-5-8ltr-350x190x120mm-storage-box-with-lid/ps/ZT1053115X?utm_campaign=pla-Office+Supplies+%26+Stationery+-+&utm_source=google&utm_medium=shopping-pla&utm_keyword=ZT1053115X&istCompanyId=6aa6787b-063e-4414-802d-129f235df603&istItemId=wtqitaqqxr&istBid=tztx&gclid=CjwKCAiAqOriBRAfEiwAEb9oXVgaVr7igdg9EMyAitKHyWwhL_ADk_pCZo07LlG5CLdbwRtpNXiO1RoCmfgQAvD_BwE)
 | GreenHouse     | IKEA      |   £12.00 |
 | Soil           | Amazon      |    £6.25 |
 | Vishay VEML6075 UV Light Sensor | Farnell      |    £2.32 |
