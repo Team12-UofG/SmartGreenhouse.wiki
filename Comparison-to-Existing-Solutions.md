@@ -19,10 +19,16 @@ Whilst the concept of incorporating 'smart' technology into a greenhouse has bee
 
 **Arduino** controlled greenhouse monitors and regulates temperature and humidity. The system involves automated fan operation, heat lamps and water drip system however, the prototype was a larger scale garden greenhouse [6]. 
 
-_[1]: https://www.sensaphone.com/industries/greenhouse.php_  
+_[1]: https://www.sensaphone.com/industries/greenhouse.php_ 
+ 
 _[2]: https://www.growtronix.com/cart/blog/how-growtronix-works-n5_  
-_[3]: https://www.monnit.com/solutions/greenhouse-monitoring_  
+
+_[3]: https://www.monnit.com/solutions/greenhouse-monitoring_ 
+ 
 _[4]: http://www.climatecontrol.com/climate-manager/_  
+
 _[5]: https://blog.hackster.io/biocontrole-turns-your-raspberry-pi-into-a-greenhouse-command-center-85dfe85ed2af_
-_[6]: https://hackaday.com/2012/06/05/large-scale-arduino-controlled-greenhouse-does-some-serious-farming/_  
+
+_[6]: https://hackaday.com/2012/06/05/large-scale-arduino-controlled-greenhouse-does-some-serious-farming/_ 
+ 
 _[7]: https://www.postscapes.com/smart-greenhouses/_
