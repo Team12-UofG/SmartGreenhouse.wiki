@@ -1,18 +1,47 @@
 ## Build Instructions
 **Greenhouse**  
-Remove all greenhouse components from packaging. Slide the smaller side panels into the edge of the larger panels. Attach the hinged roof panels on to inside of the greenhouse. Peel off the plastic coating from both sides of the window panes. Move the greenhouse onto the tray and place in the desired position e.g. on a windowsill, on a patio/deck.
+1. Remove all greenhouse components from packaging. 
+1. Slide the smaller side panels into the edge of the larger panels. 
+1. Attach the hinged roof panels on to inside of the greenhouse. 
+1. Peel off the plastic coating from both sides of the window panes. 
+1. Move the greenhouse onto the tray and place in the desired position e.g. on a windowsill, on a patio/deck.
 
 **Planter**  
-Take the transparent planter, your desired soil, and plants, bulbs or seeds. Pour soil into the planter until it is approximately 3/4 full. Plant your plants, bulbs or seeds according to instructions regarding spacing and depth. If required, water the plants. Place the planter within the greenhouse, onto the tray.
+1. Take the transparent planter, your desired soil, and plants, bulbs or seeds. 
+1. Pour soil into the planter until it is approximately 3/4 full. 
+1. Plant the plants, bulbs or seeds according to instructions regarding spacing and depth. 
+1. If required, water the plants. 
+1. Place the planter within the greenhouse, onto the tray.
 
 **Watering System**  
-Place the water tank alongside the greenhouse on a flat surface. Stick the motor to the bottom internal face of the tank, such that the output pipe (facing upwards) aligns with the hole in the lid. Attach the pipe to the outlet pipe, feed through the lid and into the greenhouse. Secure to the wall using the moveable suction cups. Feed round the inside walls of the planter and ensure the drip holes faces onto the soil bed. Fill the water tank to above the motor, only once set up is complete.
+1. Place the water tank alongside the greenhouse on a flat surface. 
+1. Stick the motor to the bottom internal face of the tank, such that the output pipe (facing upwards) aligns with the hole in the lid. 
+1. Attach the pipe to the outlet pipe, feed through the lid and into the greenhouse. 
+1. Secure to the wall using the moveable suction cups. 
+1. Feed round the inside walls of the planter and ensure the drip holes faces onto the soil bed. 
+1. Fill the water tank to above the motor, only once set up is complete.
 
 **LED Panels**  
+1. Gently moisten the suction cups on the back of the panels i.e. breathe warm breath towards them.
+1. Place one panel onto each of the hinged roof panels. 
+1. Apply firm pressure onto the panels to ensure the suction cups press flatly onto the roof. 
+
 **Heat Mat**  
+1. Either:
+    * Dig a thin trench in the soil where you want the heat mat to sit or place underneath the soil during planting.
+1. Place the heat mat.
+
 **Soil Moisture Sensor**  
-**Light Sensor**  
-**Environment sensor**  
+1. Place the soil moisture sensor box and probe within the greenhouse.
+1. Feed the connection wires through the rear slits of the greenhouse.
+1. Attach the sensor box between the greenhouse wall and planter using the suction cup. 
+1. Insert the probe into the soil so it is completely surrounded by soil. 
+
+**Light Sensor & Environment sensor**  
+1. Place the sensor box into the greenhouse. 
+1. Feed the connection wires through the rear slits of the greenhouse.
+1. Position such that the light sensor (exposed) faces towards sunlight without obstacles.
+1. Use the suction cup to attach the the greenhouse wall. 
 
 ## Installation Instructions
 
