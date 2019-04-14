@@ -3,8 +3,8 @@
 **Team structure, roles and contributions**  
 
 Our task delegation was split into the following:  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Isla** - electrical and sensor system hardware, control software, software testing
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Anton** - website and data delivery software  
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Isla** - electrical and sensor system hardware, control software, software testing, object-orientated design
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Anton** - control software, website and data delivery software  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Jaime** - construction, maintenance, social media, promotion, and documentation  
 
 To ensure equal contributions and a supportive, open team dynamic we committed three days per week to this project during the initial phases, working together in the lab space. As the deadline approached we increased this. To ensure progress during development we communicated all major decisions, discussed any issues and mutually agreed on task delegation and responsibility. Additionally, we use messaging apps to remain updated, ask for help and advice and arrange additional meetings when working independently.
