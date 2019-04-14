@@ -1,5 +1,5 @@
 
-* **Originality of the project, impact, usefulness and able to demonstrate realtime performance.**  
+**Originality of the project, impact, and usefulness**  
 
 Whilst the concept of incorporating 'smart' technology into a greenhouse has been previously explored to various extents, no such system has involved all of the SmartGreenhouse features in one product. By exploiting the **full capabilities** of the Raspberry Pi, SmartGreenhouse provides more **sophisticated functionality** than other products. The **modular** sensor system permits use with different plant species in **versatile** environments such as windowsill gardens, large garden greenhouses or can be scaled up for use industrially. The **streamline and personalised** hardware design reduces costs, making SmartGreenhouse one of the most **affordable** on the market. The key feature that differentiates SmartGreenhouse is the **automated response system** when sensor readings fall out with defined threshold ranges, making maintenance of a perfect microclimate **effortless**. Finally, SmartGreenhouse prioritises user satisfaction, utilising social media and publicity outlets to create a **community of users** and online presence as well as ensuring **attractive and intuitive** user interfaces and guides.  
 
