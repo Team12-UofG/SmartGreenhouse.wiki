@@ -17,6 +17,8 @@ The LED growth panels are designed using ultra-bright red and blue LEDs to maxim
 The electric heat mat is powered from the 5V supply from the Raspberry Pi and are controlled using an N-channel MOSFET, which is switched on using one of the output pins of the Raspberry Pi. The schematic and PCB for the electric heat mat and the controller can be found [here](https://github.com/Team12-UofG/SmartGreenhouse/tree/master/Hardware). Since the Smart Greenhouse Marigold flowers require a temperature range of 18&deg;C to 20&deg;C for optimal growth but cannot service in temperatures below 10&deg;C [3], the electric heat mat will turn on when the temperature falls below 18&deg;C.
 
 
+#### Automated Watering System
+The automated watering system uses a DC pump submerged in a small water tank, which is connected to plastic tubing to provide the plants with water. The control circuit for the automated watering system uses an N-channel MOSFET, which is switched on using one of the output pins of the Raspberry Pi. The DC pump requires its own power supply, to provide DC 12V at 0.5A. The schematic and PCB for control circuit can be found [here](https://github.com/Team12-UofG/SmartGreenhouse/tree/master/Hardware).
 
 [1] https://ipm.missouri.edu/MEG/2010/4/The-Marvelous-Marigold/
 
