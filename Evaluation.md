@@ -3,7 +3,7 @@
 * [Comparison to Existing Solutions][compare] 
 * [Publicity and Promotion][publicity]
 * [Team of Developers][team]
-* [Future work][futurework]
+* [Future Work][futurework]
  
 [realtime]: https://github.com/Team12-UofG/SmartGreenhouse/wiki/Real-Time-Assessment
 [compare]: https://github.com/Team12-UofG/SmartGreenhouse/wiki/Comparison-to-Existing-Solutions
