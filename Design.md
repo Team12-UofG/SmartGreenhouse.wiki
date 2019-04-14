@@ -1,7 +1,8 @@
 ## Software Design
 
 **Time allocation to hardware, software and debugging**  
-Once the hardware had been selected and was in development, work began on the website to give user control and system updates on the status of the SmartGreenhouse. Once the hardware was developed drivers for the three sensors were written and sourced so that the main code could be developed. Issues in the main code were tracked on GitHub and tests were developed for each of the sensors and for the response system to ensure that the hardware functioned correctly. Individual branches were made for each sensor, which was merged into the master branch once testing of the sensors was complete. A branch was then made to test all three of the sensors together, before being merged into the master branch. Finally, after uploading the website files, which were developed in tandem to the sensors, the entire system was tested and finally merged into the master branch. 
+Once the hardware had been selected and was in development, work began on the website to give user control and system updates on the status of the SmartGreenhouse. Once the hardware was developed drivers for the three sensors were written and sourced so that the main code could be developed. Issues in the main code were tracked on GitHub and tests were developed for each of the sensors and for the response system to ensure that the hardware functioned correctly. Individual branches were made for each sensor, which was merged into the master branch once testing of the sensors was complete. A branch was then made to test all three of the sensors together, before being merged into the master branch. Finally, after uploading the website files, which were developed in tandem to the sensors, the entire system was tested and finally merged into the master branch.  
+_View our Gantt Chart [here.](https://github.com/Team12-UofG/SmartGreenhouse/wiki/Team-of-Developers "here.")_
 
 
 **Version control**  
