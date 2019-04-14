@@ -20,7 +20,8 @@ A further aim of the publicity campaign is recognition from a technology/enginee
 
 * **Would users of social media or generally users would like it and share it?**  
 
-Social media interactions have been positive regarding interest in the project both from a development point of view and as a product. When asked, **80%** of our followers showed interest in utilising or trialling the SmartGreenhouse. We believe that through a strong online presence and up-to-date user friendly Github the product would be readily shared with DIY project lovers, tech heads and gardeners alike.   
+Social media interactions have been positive regarding interest in the project both from a development point of view and as a product. When asked, **80%** of our followers showed interest in utilising or trialling the SmartGreenhouse. We believe that through a strong online presence and up-to-date user friendly Github the product would be readily shared with DIY project lovers, tech heads and gardeners alike. 
+Please also see our [User Stories](https://github.com/Team12-UofG/SmartGreenhouse/wiki/User-Stories,-System-Diagram-and-State-Diagram "User Stories") for more information.
 <p align="center">
   <img src="https://github.com/Team12-UofG/SmartGreenhouse/blob/media/CollaborationOffer.PNG" width="450" />
   <img src="https://github.com/Team12-UofG/SmartGreenhouse/blob/media/PollResult.PNG" height="450" /> 
