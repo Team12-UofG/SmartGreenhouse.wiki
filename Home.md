@@ -11,7 +11,7 @@
     * [Features & Functionality][featuresandfunctionality]
 * [Software][software]
     * [Design][design]
-    * [User Stories, System Diagram & State Diagram][uml]
+    * [User Stories & State Diagram][uml]
     * [Documentation][documentation]
 * [Hardware][hardware]
     * [Component List & Selection Reasoning][components]
@@ -31,7 +31,7 @@
 [featuresandfunctionality]: https://github.com/Team12-UofG/SmartGreenhouse/wiki/Features-and-Functionality
 [software]: https://github.com/Team12-UofG/SmartGreenhouse/wiki/Software
 [design]: https://github.com/Team12-UofG/SmartGreenhouse/wiki/design
-[uml]: https://github.com/Team12-UofG/SmartGreenhouse/wiki/User-Stories,-System-Diagram-and-State-Diagram
+[uml]: https://github.com/Team12-UofG/SmartGreenhouse/wiki/User-Stories-and-State-Diagram
 [documentation]: https://github.com/Team12-UofG/SmartGreenhouse/wiki/Documentation
 [hardware]: https://github.com/Team12-UofG/SmartGreenhouse/wiki/Hardware
 [components]: https://github.com/Team12-UofG/SmartGreenhouse/wiki/Component-List-and-Selection-Reasoning
