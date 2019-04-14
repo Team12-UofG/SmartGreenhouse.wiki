@@ -16,7 +16,7 @@
     * [Comparison to Existing Solutions][compare] 
     * [Publicity and Promotion][publicity]
     * [Team of Developers][team]
-    * [Future work][futurework]
+    * [Future Work][futurework]
 * [Frequently Asked Questions][faq]
  
 [home]: https://github.com/Team12-UofG/SmartGreenhouse/wiki/Home
