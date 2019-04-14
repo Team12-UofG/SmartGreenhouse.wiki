@@ -1,11 +1,23 @@
 * **What is the release strategy / publication / publicity? How is that measured and deemed to be successful?**  
-Twitter, Facebook, Instagram, Youtube, Github  
-Use of daily/live update features such as ‘Stories’, create and utilise existing hastags e.g. #SmartGreenhouse, #raspberrypi #uofgeng, follow and interact with similar accounts or accounts that may provide opportunities and utilise to obtain customer and user feedback or opinions.
-Retained followers and interactions, increased attention and page visitation following posts and updates, direct messages and replies from other accounts, offers of collaboration or advice and sharing from other accounts.  
+
+SmartGreenhouse utilise the following social media outlets to engage with the public and potential users:  
 [Instagram](https://www.instagram.com/uofg_smartgreenhouse/?hl=en "Instagram")  
 [Twitter](https://twitter.com/UofG_SmartGreen "Twitter")  
 [Facebook](https://www.facebook.com/SmartGreenhouse-2309795909300843/?modal=admin_todo_tour "Facebook")  
-[Youtube](https://www.youtube.com/channel/UCLjnLePXFhfWH4YzIdtP1aw "Youtube")  
+[Youtube](https://www.youtube.com/channel/UCLjnLePXFhfWH4YzIdtP1aw "Youtube")   
+[Github](https://github.com/Team12-UofG/SmartGreenhouse "Github")
+
+The aim of the publicity campaign has to gain following, encourage and welcome interactions and to retain interest. The following tools have been used: 
+* Daily/frequent 'Stories' on Instagram and Facebook
+* Personal hashtag, '#SmartGreenhouse'  
+* Existing established and well-followed hashtags e.g. '#RaspberryPi', '#uofgeng'
+* Following and interacting with similar or opportunity-providing accounts
+* Asking for customer feedback and opinions
+
+Our accounts have gained a strong follower base, attracting and retaining 120 followers on Instagram since January. More importantly our followers engage with our posts, with almost every post attracting comments and 'stories' being watched and responded to. Most significantly is the offers of collaboration we have received. 
+
+A further aim of the publicity campaign is recognition from a technology/engineering publication or popular online account such as Hackaday, TNW, Wired. Now the prototype is fully complete and initial releases have been complete, attempts at this have been made using tagging, mentions and hashtags.
 
 * **Would users of social media or generally users would like it and share it?**  
-Social media interactions have been positive regarding interest in the project both from a development point of view and as a product. When asked our followers responded with **% interest in utilising or trailing our SmartGreenhouse. We believe that through a strong online presence and up-to-date user friendly Github the product would be readily shared within the DIY project lovers, tech heads and gardeners alike. 
+
+Social media interactions have been positive regarding interest in the project both from a development point of view and as a product. When asked, **80%** of our followers showed interest in utilising or trialling the SmartGreenhouse. We believe that through a strong online presence and up-to-date user friendly Github the product would be readily shared with DIY project lovers, tech heads and gardeners alike. 
