@@ -5,10 +5,10 @@
 
 |                       | Light Sensor (ms)  | Environment Sensor (ms) | Soil Moisture Sensor (ms)  | All (ms) |
 |:---------------------:|:------------------:|:-----------------------:| :------------------------: | :------: |
-| Initialisation        | 3.27297            | 17.7219                 | 1.43609                    |          |
+| Initialisation        | 3.27297            | 17.7219                 | 1.43609                    |  N/A       |
 | Call to Reading       | 3.285              | 547.7                   | 0.897968                   | 0.57     |
-| Call to Data Upload   |                    |                         |                            | 7.6        |
-
+| Call to Data Upload   |     N/A            |      N/A                |       N/A                  | 7.6        |
+ 
 |                       | LED Panels (ms)    | Heat Mat (ms)           | Motor (ms)                 | All (ms) |
 |:---------------------:|:------------------:|:-----------------------:| :------------------------: | :------: |
 | Initialisation        |                    |                         |                            |          |
@@ -27,14 +27,6 @@ Sending the data to the web server takes 7.6ms thus, the buffering adds 7.6ms of
 The BME680 sensor performs a small amount of post-processing to convert the 'raw' readings into actual values (such as temperature, humidity and air quality). Compared to the other sensors, this introduces a significant increase in the latency. However, as these calculations are relatively straightforward it has a negligible impact on the processor load. The VEML6075 data also requires a small calculation to be performed to convert the UVA and UVB readings into the UV Index. As this is a simple calculation, there is very little additional latency introduced.
 
 * **What bus protocol should be used (I2C, SPI, ...) and why?**
-I2C has been used to communicate with the sensors because this method is simple and fast.
-
-* **Low level implementation: kernel or userspace and why?**
-
-* **Data flow from hardware to GUI to output with data formats, latencies, processing and conversions.**
+I2C has been used to communicate with the sensors because this is a simple method of interfacing devices and large amounts of data can be transmitted at high speeds.
 
 * **How many threads are needed and/or how can the load be distributed to allow a responsive application?**
-
-* **How to implement the GUI? Permitted refresh rate and latency resulted from it.**
-
-* **Measurement of success of the application in the context of the problem given and evaluation of it.**
