@@ -1,11 +1,11 @@
 **Release strategy / publication / publicity, how this is measured and deemed to be successful**  
 
 SmartGreenhouse utilise the following social media outlets to engage with the public and potential users:  
-[Instagram](https://www.instagram.com/uofg_smartgreenhouse/?hl=en "Instagram")  
-[Twitter](https://twitter.com/UofG_SmartGreen "Twitter")  
-[Facebook](https://www.facebook.com/SmartGreenhouse-2309795909300843/?modal=admin_todo_tour "Facebook")  
-[Youtube](https://www.youtube.com/channel/UCLjnLePXFhfWH4YzIdtP1aw "Youtube")   
-[Github](https://github.com/Team12-UofG/SmartGreenhouse "Github")
+&nbsp;&nbsp;&nbsp;&nbsp;[Instagram](https://www.instagram.com/uofg_smartgreenhouse/?hl=en "Instagram")  
+&nbsp;&nbsp;&nbsp;&nbsp;[Twitter](https://twitter.com/UofG_SmartGreen "Twitter")  
+&nbsp;&nbsp;&nbsp;&nbsp;[Facebook](https://www.facebook.com/SmartGreenhouse-2309795909300843/?modal=admin_todo_tour "Facebook")  
+&nbsp;&nbsp;&nbsp;&nbsp;[Youtube](https://www.youtube.com/channel/UCLjnLePXFhfWH4YzIdtP1aw "Youtube")   
+&nbsp;&nbsp;&nbsp;&nbsp;[Github](https://github.com/Team12-UofG/SmartGreenhouse "Github")
 
 The aim of the publicity campaign has to gain following, encourage and welcome interactions and to retain interest. The following tools have been used: 
 * Daily/frequent 'Stories' on Instagram and Facebook
