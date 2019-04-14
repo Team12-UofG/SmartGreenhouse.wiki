@@ -14,11 +14,14 @@
 
 
 #### There has also been a number of DIY Raspberry Pi and Arduino projects.  
-**Arduino** controlled greenhouse monitors and regulates temperature and humidity. The system involves automated fan operation, heat lamps and water drip system however, the prototype was a larger scale garden greenhouse [5]. 
+**BioControle** is a Raspberry Pi add-on board created by Upsilon Engineering for small aquaponic or hydroponic gardens.The nature of the system allows for the user to define the use of inputs and outputs. A limitation of this system is for operation a Raspberry Pi 3 or higher is required, with the board being an additional cost of ~ £68 [5].
+
+**Arduino** controlled greenhouse monitors and regulates temperature and humidity. The system involves automated fan operation, heat lamps and water drip system however, the prototype was a larger scale garden greenhouse [6]. 
 
 _[1]: https://www.sensaphone.com/industries/greenhouse.php_  
 _[2]: https://www.growtronix.com/cart/blog/how-growtronix-works-n5_  
 _[3]: https://www.monnit.com/solutions/greenhouse-monitoring_  
 _[4]: http://www.climatecontrol.com/climate-manager/_  
-_[5]: https://hackaday.com/2012/06/05/large-scale-arduino-controlled-greenhouse-does-some-serious-farming/_  
-_[6]: https://www.postscapes.com/smart-greenhouses/_
+_[5]: https://blog.hackster.io/biocontrole-turns-your-raspberry-pi-into-a-greenhouse-command-center-85dfe85ed2af_
+_[6]: https://hackaday.com/2012/06/05/large-scale-arduino-controlled-greenhouse-does-some-serious-farming/_  
+_[7]: https://www.postscapes.com/smart-greenhouses/_
