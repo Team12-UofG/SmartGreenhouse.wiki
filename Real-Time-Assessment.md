@@ -3,6 +3,17 @@
 
 * **Overall latency permitted between physical event and output (control output or display of data).**
 
+|                       | Light Sensor (ms)  | Environment Sensor (ms) | Soil Moisture Sensor (ms)  | All (ms) |
+|:---------------------:|:------------------:|:-----------------------:| :------------------------: | :------: |
+| Initialisation        | 3.27297            | 17.7219                 | 1.43609                    |          |
+| Call to Reading       | 3.285              | 547.7                   | 0.897968                   | 0.57     |
+| Call to Data Upload   |                    |                         |                            |          |
+
+|                       | LED Panels (ms)    | Heat Mat (ms)           | Motor (ms)                 | All (ms) |
+|:---------------------:|:------------------:|:-----------------------:| :------------------------: | :------: |
+| Initialise Response   |                    |                         |                            |          |
+| Automatic Response    |                    |                         |                            |          |
+
 * **What is the sampling rate?**
 
 * **Buffering of data: how many samples?**
