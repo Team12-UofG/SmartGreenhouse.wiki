@@ -19,7 +19,8 @@
 
 Total cost: £75
 
-Miscellaneous
+Miscellaneous:
+* Raspberry Pi
 * 56 Ohm Resistor (x20) 
 * 100 Ohm Resistor (x16)
 * 1k Ohm Resistor (x4)
