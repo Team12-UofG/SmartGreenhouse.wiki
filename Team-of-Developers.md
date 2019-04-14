@@ -1,6 +1,6 @@
 ## Team of Developers
 
-* **Team structure, roles and contributions**  
+**Team structure, roles and contributions**  
 
 Our task delegation was split into the following:  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Isla** - electrical and sensor system hardware, software testing and object-oriented design  
