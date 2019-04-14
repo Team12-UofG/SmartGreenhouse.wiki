@@ -14,7 +14,7 @@ The soil moisture sensor uses a waterproof capacitive probe, which consists of i
 The LED growth panels are designed using ultra-bright red and blue LEDs to maximise foliage growth and flowering. The LED growth panels are powered from the 5V supply from the Raspberry Pi and are controlled using an N-channel MOSFET, which is switched on using one of the output pins of the Raspberry Pi. The first Smart Greenhouse features marigolds, which require 6 to 8 hours of sunlight daily [1]. Therefore, if the UV light level falls below a UV Index of 3, then it signifies that the light level is low [2]. This will cause the LEDs to turn on. The control of the LED growth panels can also be done through the website. The LED growth panels themselves can be placed on any smooth surface in the greenhouse due to their suction cups.
 
 #### Electric Heat Mat
-The electric heat mat is powered from the 5V supply from the Raspberry Pi and are controlled using an N-channel MOSFET, which is switched on using one of the output pins of the Raspberry Pi. Since the Smart Greenhouse Marigold flowers require a temperature range of 18&degC
+The electric heat mat is powered from the 5V supply from the Raspberry Pi and are controlled using an N-channel MOSFET, which is switched on using one of the output pins of the Raspberry Pi. Since the Smart Greenhouse Marigold flowers require a temperature range of 18&deg;C
 
 [1] https://ipm.missouri.edu/MEG/2010/4/The-Marvelous-Marigold/
 [2] https://www.epa.gov/sunsafety/uv-index-scale-1
