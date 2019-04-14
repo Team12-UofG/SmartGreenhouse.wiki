@@ -15,7 +15,8 @@
 | Automatic Response    |                    |                         |                            |          |
 
 * **What is the sampling rate?**
-
+The sensors are read every 500ms. This sampling speed will appear instant to the user.
+The website is updated every 10 seconds so as not to flood the server with unnecessary values.
 * **Buffering of data: how many samples?**
 
 * **How does the buffering impact on the realtime performance and how much latency is introduced?**
@@ -35,5 +36,4 @@
 * **How to implement the GUI? Permitted refresh rate and latency resulted from it.**
 
 * **Measurement of success of the application in the context of the problem given and evaluation of it.**
-
 
