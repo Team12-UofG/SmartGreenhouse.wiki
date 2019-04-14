@@ -5,7 +5,7 @@
 </p>
 <p align="center">
   <br><br>
-  <img src="https://github.com/Team12-UofG/SmartGreenhouse/blob/media/User Stories.png?raw=true">
+  <img src="https://github.com/Team12-UofG/SmartGreenhouse/blob/media/UserStories.png?raw=true">
 </p>
 
 _Please find full details of these user stories in file at SmartGreenhouse/media/SmartGreenhouse User Stories.pdf._
