@@ -12,4 +12,8 @@ _Please find full details of these user stories in file at SmartGreenhouse/media
 
 ## System Diagram
 
-## State Diagram 
+## State Diagram   
+<p align="center">
+  <br><br>
+  <img src="https://github.com/Team12-UofG/SmartGreenhouse/blob/media/StateDiagram.png?raw=true">
+</p>
