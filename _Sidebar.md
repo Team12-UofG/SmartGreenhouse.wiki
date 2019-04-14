@@ -17,6 +17,7 @@
     * [Publicity and Promotion][publicity]
     * [Team of Developers][team]
     * [Future work][futurework]
+* [Frequently Asked Questions][faq]
  
 [home]: https://github.com/Team12-UofG/SmartGreenhouse/wiki/Home
 [projectoverview]: https://github.com/Team12-UofG/SmartGreenhouse/wiki/Project-Overview
@@ -36,3 +37,4 @@
 [publicity]: https://github.com/Team12-UofG/SmartGreenhouse/wiki/Publicity-and-Promotion
 [team]: https://github.com/Team12-UofG/SmartGreenhouse/wiki/Team-of-Developers
 [futurework]: https://github.com/Team12-UofG/SmartGreenhouse/wiki/Future-Work
+[faq]: https://github.com/Team12-UofG/SmartGreenhouse/wiki/Frequently-Asked-Questions
