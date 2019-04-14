@@ -15,7 +15,7 @@ Whilst the concept of incorporating 'smart' technology into a greenhouse has bee
 
 
 #### There has also been a number of DIY Raspberry Pi and Arduino projects, two are detailed below.  
-**BioControle** is a Raspberry Pi add-on board created by Upsilon Engineering for small aquaponic or hydroponic gardens.The nature of the system allows for the user to define the use of inputs and outputs. A limitation of this system is for operation a Raspberry Pi 3 or higher is required, with the board being an additional cost of ~ £68 [5].
+**BioControle** is a Raspberry Pi add-on board created by Upsilon Engineering for small aquaponic or hydroponic gardens. The nature of the system allows for the user to define the use of inputs and outputs. A limitation of this system is for operation a Raspberry Pi 3 or higher is required, with the board being an additional cost of ~ £68 [5].
 
 **Arduino** controlled greenhouse monitors and regulates temperature and humidity. The system involves automated fan operation, heat lamps and water drip system however, the prototype was a larger scale garden greenhouse [6]. 
 
