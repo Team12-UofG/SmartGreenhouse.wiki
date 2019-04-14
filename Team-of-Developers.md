@@ -3,7 +3,7 @@
 **Team structure, roles and contributions**  
 
 Our task delegation was split into the following:  
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Isla** - electrical and sensor system hardware, control software, software testing, object-orientated design
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Isla** - system hardware, control software, software testing
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Anton** - control software, website and data delivery software  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Jaime** - construction, maintenance, social media, promotion, and documentation  
 
