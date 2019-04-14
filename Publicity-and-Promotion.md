@@ -21,6 +21,11 @@ The aim of the publicity campaign has to gain following, encourage and welcome i
 
 Our accounts have gained a strong follower base, attracting and retaining 120 followers on Instagram since January. More importantly our followers engage with our posts, with almost every post attracting comments and 'stories' being watched and responded to. Most significantly is the offers of collaboration we have received. 
 
+Users can stay up to date and provide suggestions for the latest releases from SmartGreenhouse via our social media platforms. Furthermore, momentum around such release can be generated amongst followers. Our release strategy is as follows:
+* **v1.0**: Reads all the sensor values and uploads the data to the server
+* **v2.0**: Automatic response systems are operational, e.g. LEDs turn on when the UV light sensor reading is below the threshold
+* **v2.1**: Neater code and use of threads.
+
 A further aim of the publicity campaign is recognition from a technology/engineering publication or popular online account such as Hackaday, TNW, Wired. Now the prototype is fully complete and initial releases have been complete, attempts at this have been made using tagging, mentions and hashtags.
 
 **Users of social media or generally users would like it and share it**  
