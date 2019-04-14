@@ -1,6 +1,6 @@
 ## Team of Developers
 
-* **Team structure: which roles in a team of 3 and how equal contributions are guaranteed?**  
+* **Team structure, roles and contributions**  
 
 Our task delegation was split into the following:  
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**Isla** - electrical and sensor system hardware, software testing and object-oriented design  
