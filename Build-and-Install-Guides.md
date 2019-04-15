@@ -29,9 +29,9 @@
 1. Fill the water tank to above the motor, only once set up is complete.
 <p align="center">
   <br><br>
-  <img src="https://github.com/Team12-UofG/SmartGreenhouse/blob/media/WaterTank.jpg" width="250">
-  <img src="https://github.com/Team12-UofG/SmartGreenhouse/blob/media/WateringPipe1.JPG" width="250">
-  <img src="https://github.com/Team12-UofG/SmartGreenhouse/blob/media/Wateringpipe2.JPG" width="250">
+  <img src="https://github.com/Team12-UofG/SmartGreenhouse/blob/media/WaterTank.jpg" width="200">
+  <img src="https://github.com/Team12-UofG/SmartGreenhouse/blob/media/WateringPipe1.JPG" width="200">
+  <img src="https://github.com/Team12-UofG/SmartGreenhouse/blob/media/Wateringpipe2.JPG" width="200">
 </p>
 <p align="center">
 <i> Watering system: tank and piping positioning.</i>
@@ -43,8 +43,8 @@
 1. Apply firm pressure onto the panels to ensure the suction cups press flatly onto the roof. 
 <p align="center">
   <br><br>
-  <img src="https://github.com/Team12-UofG/SmartGreenhouse/blob/media/LEDunder.JPG" width="400">
-  <img src="https://github.com/Team12-UofG/SmartGreenhouse/blob/media/LEDsuction.JPG" width="400">
+  <img src="https://github.com/Team12-UofG/SmartGreenhouse/blob/media/LEDunder.JPG" width="300">
+  <img src="https://github.com/Team12-UofG/SmartGreenhouse/blob/media/LEDsuction.JPG" width="300">
 </p>
 <p align="center">
 <i> LED panels: attachment and positioning.</i>
