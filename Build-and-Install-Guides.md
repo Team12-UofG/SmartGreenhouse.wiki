@@ -27,12 +27,11 @@
 1. Secure to the wall using the moveable suction cups. 
 1. Feed round the inside walls of the planter and ensure the drip holes faces onto the soil bed. 
 1. Fill the water tank to above the motor, only once set up is complete.
-
 <p align="center">
   <br><br>
-  <img src="https://github.com/Team12-UofG/SmartGreenhouse/blob/media/WaterTank.jpg" width="300">
-  <img src="https://github.com/Team12-UofG/SmartGreenhouse/blob/media/WateringPipe1.JPG" width="300">
-  <img src="https://github.com/Team12-UofG/SmartGreenhouse/blob/media/Wateringpipe2.JPG" width="300">
+  <img src="https://github.com/Team12-UofG/SmartGreenhouse/blob/media/WaterTank.jpg" width="250">
+  <img src="https://github.com/Team12-UofG/SmartGreenhouse/blob/media/WateringPipe1.JPG" width="250">
+  <img src="https://github.com/Team12-UofG/SmartGreenhouse/blob/media/Wateringpipe2.JPG" width="250">
 </p>
 <p align="center">
 <i> Watering system: tank and piping positioning.</i>
@@ -42,11 +41,26 @@
 1. Gently moisten the suction cups on the back of the panels i.e. breathe warm breath towards them.
 1. Place one panel onto each of the hinged roof panels. 
 1. Apply firm pressure onto the panels to ensure the suction cups press flatly onto the roof. 
+<p align="center">
+  <br><br>
+  <img src="https://github.com/Team12-UofG/SmartGreenhouse/blob/media/LEDunder.JPG" width="400">
+  <img src="https://github.com/Team12-UofG/SmartGreenhouse/blob/media/LEDsuction.JPG" width="400">
+</p>
+<p align="center">
+<i> LED panels: attachment and positioning.</i>
+</p>
 
 **Heat Mat**  
 1. Either:
     * Dig a thin trench in the soil where you want the heat mat to sit or place underneath the soil during planting.
-1. Place the heat mat.
+1. Place the heat mat.  
+<p align="center">
+  <br><br>
+  <img src="https://github.com/Team12-UofG/SmartGreenhouse/blob/media/HeatMat.JPG" width="500">
+</p>
+<p align="center">
+<i> Heat mat: trench and positioning.</i>
+</p>
 
 **Soil Moisture Sensor**  
 1. Place the soil moisture sensor box and probe within the greenhouse.
@@ -59,11 +73,26 @@
 1. Feed the connection wires through the rear slits of the greenhouse.
 1. Position such that the light sensor (exposed) faces towards sunlight without obstacles.
 1. Use the suction cup to attach the the greenhouse wall. 
+<p align="center">
+  <br><br>
+  <img src="https://github.com/Team12-UofG/SmartGreenhouse/blob/media/EnvironmentLight.jpg" height="400">
+</p>
+<p align="center">
+<i> Environment and UV light sensor box: attachment and positioning.</i>
+</p>
 
 **Connecting The Components**
 1. Ensure all cables and connections have been fed out of the greenhouse structure.
 1. Use the Raspberry Pi header to plug in the component cables to the appropriate pins depending on the connector size. 
 1. If using with a screen, mouse, keyboard or ethernet cable, attach these cables to the designated ports. 
+<p align="center">
+  <br><br>
+  <img src="https://github.com/Team12-UofG/SmartGreenhouse/blob/media/CableHoles.jpg" height="400">
+</p>
+<p align="center">
+<i> Cable holes and connections to Raspberry Pi header.</i>
+</p>
+
 
 ## Installation Instructions
 1. Download the binaries from the SmartGreenhouse GitHub release page [here](https://github.com/Team12-UofG/SmartGreenhouse/releases).
