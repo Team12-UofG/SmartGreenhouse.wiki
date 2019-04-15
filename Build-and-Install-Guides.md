@@ -67,6 +67,13 @@
 1. Feed the connection wires through the rear slits of the greenhouse.
 1. Attach the sensor box between the greenhouse wall and planter using the suction cup. 
 1. Insert the probe into the soil so it is completely surrounded by soil. 
+<p align="center">
+  <br><br>
+  <img src="https://github.com/Team12-UofG/SmartGreenhouse/blob/media/SoilMoisture.JPG" width="500">
+</p>
+<p align="center">
+<i> Soil moisture sensor box and probe: attachment and positioning.</i>
+</p>
 
 **Light Sensor & Environment sensor**  
 1. Place the sensor box into the greenhouse. 
