@@ -102,6 +102,7 @@
 </p>
 
 
+
 ## Installation Instructions
 ### On your own Raspberry Pi
 1. Download the binaries from the SmartGreenhouse GitHub release page [here](https://github.com/Team12-UofG/SmartGreenhouse/releases).
@@ -111,6 +112,8 @@
 
 ### On the Team12 Smart Greenhouse Raspberry Pi
 The Smart Greenhouse automated system will automatically boot-up once the user has logged in to the Raspberry Pi.
+
+
 
 ## Accessing SmartGreenhouse Webpage
 1. Search for and connect to the hidden WiFi network `rank510iot`, password is available on request.
