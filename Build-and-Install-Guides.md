@@ -12,6 +12,13 @@
 1. Plant the plants, bulbs or seeds according to instructions regarding spacing and depth. 
 1. If required, water the plants. 
 1. Place the planter within the greenhouse, onto the tray.
+<p align="center">
+  <br><br>
+  <img src="https://github.com/Team12-UofG/SmartGreenhouse/blob/media/IMG_8984.JPG" width="400">
+</p>
+<p align="center">
+<i> Assembled greenhouse and planter with Marigold sprouts.</i>
+</p>
 
 **Watering System**  
 1. Place the water tank alongside the greenhouse on a flat surface. 
@@ -20,6 +27,16 @@
 1. Secure to the wall using the moveable suction cups. 
 1. Feed round the inside walls of the planter and ensure the drip holes faces onto the soil bed. 
 1. Fill the water tank to above the motor, only once set up is complete.
+
+<p align="center">
+  <br><br>
+  <img src="https://github.com/Team12-UofG/SmartGreenhouse/blob/media/WaterTank.jpg" width="300">
+  <img src="https://github.com/Team12-UofG/SmartGreenhouse/blob/media/WateringPipe1.JPG" width="300">
+  <img src="https://github.com/Team12-UofG/SmartGreenhouse/blob/media/Wateringpipe2.JPG" width="300">
+</p>
+<p align="center">
+<i> Watering system: tank and piping positioning.</i>
+</p>
 
 **LED Panels**  
 1. Gently moisten the suction cups on the back of the panels i.e. breathe warm breath towards them.
