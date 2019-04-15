@@ -44,4 +44,3 @@ Please also see our [User Stories](https://github.com/Team12-UofG/SmartGreenhous
   <i>Collaboration offer received on Instagram.&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</i>
   <i>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Result of Instagram poll.</i>
 </p>
-<iframe width="560" height="315" src="https://www.youtube.com/embed/gEjdOKHKC_Y" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
