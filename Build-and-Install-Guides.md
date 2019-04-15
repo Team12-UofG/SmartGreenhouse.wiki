@@ -44,7 +44,11 @@
 1. Use the suction cup to attach the the greenhouse wall. 
 
 ## Installation Instructions
-* Download the binaries from the SmartGreenhouse GitHub release page [here](https://github.com/Team12-UofG/SmartGreenhouse/releases).
-* Compile the code using the g++ compiler and the relevant linker flags
+1. Download the binaries from the SmartGreenhouse GitHub release page [here](https://github.com/Team12-UofG/SmartGreenhouse/releases).
+1. Compile the code using the g++ compiler and the relevant linker flags
  for example:
 ````g++ -o demo demo.cpp bme680.c -lwiringPi -lmysqlclient -lrt````
+
+## Accessing SmartGreenhouse Webpage
+1. Search for and connect to the hidden wifi network `rank510iot`, password: `raspberry`.
+2. Open webpage, http://192.168.1.195/index.html.
