@@ -109,5 +109,5 @@
 ````g++ -o demo demo.cpp bme680.c -lwiringPi -lmysqlclient -lrt````
 
 ## Accessing SmartGreenhouse Webpage
-1. Search for and connect to the hidden wifi network `rank510iot`, password: `raspberry`.
+1. Search for and connect to the hidden wifi network `rank510iot`, password is available on request.
 2. Open webpage, http://192.168.1.195/index.html.
