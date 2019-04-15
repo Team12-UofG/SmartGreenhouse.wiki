@@ -14,11 +14,27 @@ The soil moisture sensor uses a waterproof capacitive probe, which consists of i
 The LED growth panels are designed using ultra-bright red and blue LEDs to maximise foliage growth and flowering. The LED growth panels are powered from the 5V supply from the Raspberry Pi and are controlled using an N-channel MOSFET, which is switched on using one of the output pins of the Raspberry Pi. The schematic and PCB for the LED growth panels and the controller can be found [here](https://github.com/Team12-UofG/SmartGreenhouse/tree/master/Hardware). The first Smart Greenhouse features marigolds, which require 6 to 8 hours of sunlight daily [1]. Therefore, if the UV light level falls below a UV Index of 3, then it signifies that the light level is low [2]. This will cause the LEDs to turn on. The control of the LED growth panels can also be done through the website. The LED growth panels themselves can be placed on any smooth surface in the greenhouse due to their suction cups.
 
 #### Electric Heat Mat
-The electric heat mat is powered from the 5V supply from the Raspberry Pi and are controlled using an N-channel MOSFET, which is switched on using one of the output pins of the Raspberry Pi. The schematic and PCB for the electric heat mat and the controller can be found [here](https://github.com/Team12-UofG/SmartGreenhouse/tree/master/Hardware). Since the Smart Greenhouse Marigold flowers require a temperature range of 18&deg;C to 20&deg;C for optimal growth but cannot service in temperatures below 10&deg;C [3], the electric heat mat will turn on when the temperature falls below 18&deg;C.
+The electric heat mat is powered from the 5V supply from the Raspberry Pi and are controlled using an N-channel MOSFET, which is switched on using one of the output pins of the Raspberry Pi. Terminal blocks are used for the output connections to the LED panels and the electric heat mat, as this is the most secure type of connector. 4 pin and 2 pin molex connectors have been as the 5v supply and GPIO input respectively. These connectors are polarised and of different sizes to ensure all connections are made correctly. The schematic and PCB for the electric heat mat and the controller can be found [here](https://github.com/Team12-UofG/SmartGreenhouse/tree/master/Hardware). Since the Smart Greenhouse Marigold flowers require a temperature range of 18&deg;C to 20&deg;C for optimal growth but cannot service in temperatures below 10&deg;C [3], the electric heat mat will turn on when the temperature falls below 18&deg;C.
 
 
 #### Automated Watering System
-The automated watering system uses a DC pump submerged in a small water tank, which is connected to plastic tubing to provide the plants with water. The control circuit for the automated watering system uses an N-channel MOSFET, which is switched on using one of the output pins of the Raspberry Pi. The DC pump requires its own power supply, to provide DC 12V at 0.5A. The schematic and PCB for control circuit can be found [here](https://github.com/Team12-UofG/SmartGreenhouse/tree/master/Hardware).
+The automated watering system uses a DC pump submerged in a small water tank, which is connected to plastic tubing to provide the plants with water. The control circuit for the automated watering system uses an N-channel MOSFET, which is switched on using one of the output pins of the Raspberry Pi. The DC pump requires its own power supply, to provide DC 12V at 0.5A. A flyback diode has been used in parallel with the DC pump to protect the circuit against any sudden voltage spikes produced by the DC pump as a result of the supply current being suddenly reduced or interrupted. 2 pin molex connectors have been used for convenience on this small breakout module, as the DC pump has in-built connection. The PCB comes pre-mounted to the Raspberry Pi with all connections already made. The schematic and PCB for control circuit can be found [here](https://github.com/Team12-UofG/SmartGreenhouse/tree/master/Hardware).
+
+
+### Smart Greenhouse Pi HAT
+The Raspberry Pi HAT sits on top of the Pi to provide safe and sturdy communication between the Smart Greenhouse sensors and response system to the Raspberry Pi. The sturdy connection ports are molex connectors, which are polarised to ensure correct orientation to prevent any damage to the Smart Greenhouse sensors. Additional ports have been included for use with other breakout modules and for future additions to the Smart Greenhouse hardware.
+
+The Smart Greenhouse sensors can be connected to any of the I2C and 3v3 ports, as each device has a unique address that is used to identify itself over I2C. The connector size to the Smart Greenhouse Pi HAT depends on the application, for example the I2C ports are 2 pin molex connectors and the 3v3 ports are 3 pin molex connectors to ensure that everything is connected properly. Additionally, the molex connectors can only be connected in one orientation to prevent any damage to the Smart Greenhouse sensors or response system. 
+
+Features:
+* HAT format board
+* 6x I2C ports (2 pin)
+* 3x GPIO access ports (4 pin)
+* 3x 3v3 supply access ports (3 pin)
+* 2x 5V supply access port (6 pin)
+* Standoffs to hold the Pi HAT securely
+* Reverse polarity protection built into the 5v and 3v3 supply ports
+
 
 [1] https://ipm.missouri.edu/MEG/2010/4/The-Marvelous-Marigold/
 
