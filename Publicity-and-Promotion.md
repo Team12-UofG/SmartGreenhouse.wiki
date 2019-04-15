@@ -19,7 +19,7 @@ The aim of the publicity campaign has to gain following, encourage and welcome i
   <img src="https://github.com/Team12-UofG/SmartGreenhouse/blob/media/ColourScheme.png" raw=true/>
 </p>
 
-Our accounts have gained a strong follower base, attracting and retaining 120 followers on Instagram since January. More importantly our followers engage with our posts, with almost every post attracting comments and 'stories' being watched and responded to. Most significantly is the offers of collaboration we have received. 
+Our accounts have gained a strong follower base, attracting and retaining over 150 followers on Instagram since January. More importantly our followers engage with our posts, with almost every post attracting comments and 'stories' being watched and responded to. Most significantly is the offers of collaboration we have received. 
 
 Users can stay up to date and provide suggestions for the latest releases from SmartGreenhouse via our social media platforms. Furthermore, momentum around such release can be generated amongst followers. Our release strategy was as follows:
 * **v1.0**: Reads all the sensor values and uploads the data to the server
