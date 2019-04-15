@@ -43,5 +43,7 @@ The UV light sensor and environment sensor were chosen as they are both digital 
 There are no digital soil moisture sensors available on the market and so a custom-designed capacitive soil moisture sensor was developed. Capacitive soil moisture sensors are offer far greater performance than resistive soil moisture sensors, which are susceptible to corrosion and performance degradation. The design of the capacitive soil moisture sensor is based on a novel sensor design proposed by N. R. Harris and A. Stonard [3].
 
 [1] https://www.bosch-sensortec.com/bst/products/all_products/bme680
+
 [2] https://www.vishay.com/company/press/releases/2016/160503VEML6075/
+
 [3] https://www.researchgate.net/publication/329373426_A_Printed_Capacitance_Sensor_for_Soil_Moisture_Measurement
