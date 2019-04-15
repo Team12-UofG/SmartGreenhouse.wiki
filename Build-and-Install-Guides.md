@@ -43,6 +43,11 @@
 1. Position such that the light sensor (exposed) faces towards sunlight without obstacles.
 1. Use the suction cup to attach the the greenhouse wall. 
 
+**Connecting The Components**
+1. Ensure all cables and connections have been fed out of the greenhouse structure.
+1. Use the Raspberry Pi header to plug in the component cables to the appropriate pins depending on the connector size. 
+1. If using with a screen, mouse, keyboard or ethernet cable, attach these cables to the designated ports. 
+
 ## Installation Instructions
 1. Download the binaries from the SmartGreenhouse GitHub release page [here](https://github.com/Team12-UofG/SmartGreenhouse/releases).
 1. Compile the code using the g++ compiler and the relevant linker flags
