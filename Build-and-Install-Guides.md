@@ -30,8 +30,8 @@
 <p align="center">
   <br><br>
   <img src="https://github.com/Team12-UofG/SmartGreenhouse/blob/media/WaterTank.jpg" height="225">
-  <img src="https://github.com/Team12-UofG/SmartGreenhouse/blob/media/WateringPipe1.JPG" width="280">
-  <img src="https://github.com/Team12-UofG/SmartGreenhouse/blob/media/Wateringpipe2.JPG" width="280">
+  <img src="https://github.com/Team12-UofG/SmartGreenhouse/blob/media/WateringPipe1.JPG" width="260">
+  <img src="https://github.com/Team12-UofG/SmartGreenhouse/blob/media/Wateringpipe2.JPG" width="260">
 </p>
 <p align="center">
 <i> Watering system: tank and piping positioning.</i>
