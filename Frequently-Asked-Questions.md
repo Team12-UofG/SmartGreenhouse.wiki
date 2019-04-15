@@ -20,3 +20,5 @@ Follow these steps to ensure your system is correctly set up.
 * Ensure the required packages are present and software installation is complete, see [here.](https://github.com/Team12-UofG/SmartGreenhouse/wiki/Build-and-Install-Guides "here.")
 * Inspect the sensor circuit for damage or broken connections. 
 * If you have not found the problem, please contact SmartGreenhouse via our social media outlets _(see below)_.
+
+**If you haven't found the answer here, send us a message with your enquiry on any of our social media outlets and we will respond as soon as possible.**
