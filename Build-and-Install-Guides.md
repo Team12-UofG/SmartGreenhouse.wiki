@@ -108,7 +108,7 @@
 1. Download the binaries from the SmartGreenhouse GitHub release page [here](https://github.com/Team12-UofG/SmartGreenhouse/releases).
 1. Compile the code using the g++ compiler and the relevant linker flags
  for example:
-````g++ -o demo demo.cpp bme680.c -lwiringPi -lmysqlclient -lrt````
+````g++ -o demo demo.cpp bme680.cpp -lwiringPi -lmysqlclient -lrt````
 
 ### On the Team12 Smart Greenhouse Raspberry Pi
 The Smart Greenhouse automated system will automatically boot-up once the user has logged in to the Raspberry Pi.
