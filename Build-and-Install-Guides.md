@@ -29,9 +29,9 @@
 1. Fill the water tank to above the motor, only once set up is complete.
 <p align="center">
   <br><br>
-  <img src="https://github.com/Team12-UofG/SmartGreenhouse/blob/media/WaterTank.jpg" width="200">
-  <img src="https://github.com/Team12-UofG/SmartGreenhouse/blob/media/WateringPipe1.JPG" width="200">
-  <img src="https://github.com/Team12-UofG/SmartGreenhouse/blob/media/Wateringpipe2.JPG" width="200">
+  <img src="https://github.com/Team12-UofG/SmartGreenhouse/blob/media/WaterTank.jpg" height="225">
+  <img src="https://github.com/Team12-UofG/SmartGreenhouse/blob/media/WateringPipe1.JPG" width="300">
+  <img src="https://github.com/Team12-UofG/SmartGreenhouse/blob/media/Wateringpipe2.JPG" width="300">
 </p>
 <p align="center">
 <i> Watering system: tank and piping positioning.</i>
@@ -69,7 +69,7 @@
 1. Insert the probe into the soil so it is completely surrounded by soil. 
 <p align="center">
   <br><br>
-  <img src="https://github.com/Team12-UofG/SmartGreenhouse/blob/media/SoilMoisture.JPG" width="500">
+  <img src="https://github.com/Team12-UofG/SmartGreenhouse/blob/media/SoilMoisture.jpg" height="400">
 </p>
 <p align="center">
 <i> Soil moisture sensor box and probe: attachment and positioning.</i>
@@ -95,6 +95,7 @@
 <p align="center">
   <br><br>
   <img src="https://github.com/Team12-UofG/SmartGreenhouse/blob/media/CableHoles.jpg" height="400">
+  <img src="https://github.com/Team12-UofG/SmartGreenhouse/blob/media/PiHeaderJPG.jpg" height="400">
 </p>
 <p align="center">
 <i> Cable holes and connections to Raspberry Pi header.</i>
